@@ -1,0 +1,6 @@
+# pages.dev の住所(本番とプレビュー)は検索に出さない。本番は kikukawaworks.com だけにする(2026-12-01)
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
